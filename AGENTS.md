@@ -1,6 +1,6 @@
 # CiscoHighlighter
 
-This file holds every agent instruction for this repository. `CLAUDE.md` holds only `@AGENTS.md` so Claude Code loads it. Edit only this file, so the instructions are never duplicated.
+This file holds every agent instruction for this repository. `CLAUDE.md` is only a pointer that imports this file, so Claude Code loads it. Edit only this file, so the instructions are never duplicated.
 
 VS Code extension for Cisco configuration syntax highlighting.
 
